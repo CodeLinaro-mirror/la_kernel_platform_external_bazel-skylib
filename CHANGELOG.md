@@ -1,3 +1,42 @@
+# Release 1.9.2
+
+**What's Changed**
+* Revert allow_symlink = True by default for non-executables
+* Change from stamp to some other boolean flag 
+* Update Bazel versions in CI: drop Bazel 6, add Bazel 9 
+* Change Starlark flag default propagation from "universal" to "target"
+
+**Contributors**:
+@gzm0, @kotlaja, @susinmotion, @justinhorvitz
+
+# Release 1.9.1
+
+Skipped due to [CI failure](https://github.com/bazelbuild/bazel-skylib/actions/runs/25128976486)
+
+# Release 1.9.0
+
+**What's Changed**
+* Optimize `copy_file` and set `allow_symlink` by default to `True` if `is_executable` is `False` (#565)
+* Give `rules/private:is_windows` an empty `applicable_license` (#600)
+* Bump `rules_go` dependency for compatibility with Bazel 9 (#601)
+
+**Contributors**:
+@fdinoff, @fmeum, @fweikert, @susinmotion
+
+**Full Changelog**: https://github.com/bazelbuild/bazel-skylib/compare/1.8.2...1.9.0
+
+# Release 1.8.2
+
+**New Features**
+* Introduce repeatable_string_flag (#593)
+
+**Other Changes**
+* Migrate `copy_directory` away from deprecated host constraint (#588)
+
+**Contributors**
+* fmeum@
+* susinmotion@
+
 # Release 1.8.1
 
 **What's Changed**

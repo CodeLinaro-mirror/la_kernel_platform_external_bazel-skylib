@@ -1,5 +1,5 @@
 load("//:bzl_library.bzl", "bzl_library")
-load(":copy_file_private.bzl", "is_windows")
+load(":copy_common.bzl", "is_windows")
 
 package(default_applicable_licenses = ["//:license"])
 
@@ -7,6 +7,7 @@ licenses(["notice"])
 
 is_windows(
     name = "is_windows",
+    applicable_licenses = [],  # no output artifacts
     visibility = ["//visibility:public"],
 )
 
