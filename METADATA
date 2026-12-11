@@ -7,15 +7,15 @@ description: ""
 third_party {
   license_type: NOTICE
   last_upgrade_date {
-    year: 2025
-    month: 7
-    day: 30
+    year: 2026
+    month: 12
+    day: 9
   }
   homepage: "https://github.com/bazelbuild/bazel-skylib"
   identifier {
     type: "Git"
     value: "https://github.com/bazelbuild/bazel-skylib.git"
-    version: "56a2abbaf131332835ab2721a258ea3c763a7178"
-    closest_version: "1.8.1"
+    version: "3de43ed45e1c7923d53c4db56ca3de3e46601580"
+    closest_version: "1.9.2"
   }
 }
